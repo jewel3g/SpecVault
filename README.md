@@ -1,3 +1,5 @@
+# SpecVault — Engineering standards reference
+
 
 ---
 
@@ -28,3 +30,9 @@ Official standards must always be purchased from the appropriate bodies (IEC, IS
 
 ## 🌍 Vision
 To become the **go-to open reference** for engineers and compliance experts navigating the world of **international standards**.
+
+## Engineering context and validation
+
+Engineering standards reference index. Verify current editions with official publishers and respect copyright. Listing a standard does not establish compliance.
+
+[Electronics engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
