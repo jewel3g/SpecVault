@@ -36,3 +36,7 @@ To become the **go-to open reference** for engineers and compliance experts navi
 Engineering standards reference index. Verify current editions with official publishers and respect copyright. Listing a standard does not establish compliance.
 
 [Electronics engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Engineering reference governance
+
+Record the standard identifier, exact edition, issuing body, scope, official source and date checked. For a project, maintain an applicability matrix linking requirements to design decisions, verification methods and evidence. Do not reproduce protected standards text or infer certification from an index entry.
